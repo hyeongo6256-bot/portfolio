@@ -634,6 +634,31 @@ a { color: inherit; text-decoration: none; }
   display: block;
 }
 
+.work-book__page--video-fill {
+  position: relative;
+  padding: 0;
+  overflow: hidden;
+  background: #000;
+}
+
+.work-book__video-fill-bg,
+.work-book__video-fill-fg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.work-book__video-fill-bg {
+  object-fit: cover;
+  filter: blur(40px) brightness(0.65) saturate(1.2);
+  transform: scale(1.2);
+}
+
+.work-book__video-fill-fg {
+  object-fit: contain;
+}
+
 .work-book__page--video-overlay {
   position: relative;
 }

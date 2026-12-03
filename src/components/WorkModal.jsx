@@ -91,8 +91,9 @@ function Page({ page, pageNumber }) {
 
   if (page.type === 'video') {
     return (
-      <div className="work-book__page work-book__page--image">
-        <video src={page.src} poster={page.poster} controls playsInline />
+      <div className="work-book__page work-book__page--video-fill">
+        <video src={page.src} className="work-book__video-fill-bg" autoPlay muted loop playsInline />
+        <video src={page.src} poster={page.poster} controls playsInline className="work-book__video-fill-fg" />
       </div>
     );
   }
