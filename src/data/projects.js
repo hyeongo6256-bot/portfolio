@@ -200,7 +200,7 @@ export const projects = [
     thumbClass: 'work-card__thumb--6',
     thumbImage: '/work/screen-demo/poster.jpg',
     thumbVideo: '/work/screen-demo/demo.mp4',
-    inProgress: true,
+    inProgress: false,
     tag: 'WEB DESIGN',
     title: 'eggboy.im',
     date: '2025.Nov',
