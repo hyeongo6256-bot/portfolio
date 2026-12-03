@@ -199,7 +199,7 @@ export const projects = [
     year: 2025,
     thumbClass: 'work-card__thumb--6',
     thumbImage: '/work/screen-demo/poster.jpg',
-    thumbVideo: '/work/screen-demo/demo.mp4',
+    thumbVideo: '/work/screen-demo/who-made-this.mp4',
     inProgress: false,
     tag: 'WEB DESIGN',
     title: 'eggboy.im',
