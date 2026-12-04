@@ -77,6 +77,10 @@ function ImageThenVideoInset({ image, bgImage, video, box, delay }) {
 function Page({ page, pageNumber }) {
   if (!page) return <div className="work-book__page" />;
 
+  if (page.type === 'video-spread' || page.type === 'spread-filler') {
+    return <div className="work-book__page" />;
+  }
+
   if (page.type === 'image') {
     return (
       <div className="work-book__page work-book__page--image">
@@ -209,6 +213,8 @@ export default function WorkModal({ project, onClose }) {
 
   const leftIndex = spreadIndex * 2;
   const rightIndex = leftIndex + 1;
+  const leftPage = pages[leftIndex];
+  const isVideoSpread = leftPage?.type === 'video-spread';
 
   return (
     <div className="work-modal-overlay" onClick={onClose}>
@@ -233,8 +239,20 @@ export default function WorkModal({ project, onClose }) {
           ›
         </button>
         <div className="work-book__spread">
-          <Page key={leftIndex} page={pages[leftIndex]} pageNumber={String(leftIndex + 1).padStart(2, '0')} />
+          <Page key={leftIndex} page={leftPage} pageNumber={String(leftIndex + 1).padStart(2, '0')} />
           <Page key={rightIndex} page={pages[rightIndex]} pageNumber={String(rightIndex + 1).padStart(2, '0')} />
+          {isVideoSpread && (
+            <>
+              <video
+                key={`spread-video-fg-${leftIndex}`}
+                src={leftPage.src}
+                className="work-book__video-spread-fg"
+                controls
+                autoPlay
+                playsInline
+              />
+            </>
+          )}
         </div>
         <span className="work-book__page-count">{spreadIndex + 1} / {spreadCount}</span>
       </div>

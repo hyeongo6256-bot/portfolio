@@ -199,8 +199,12 @@ export const projects = [
     year: 2025,
     thumbClass: 'work-card__thumb--6',
     thumbImage: '/work/screen-demo/poster.jpg',
-    thumbVideo: '/work/screen-demo/who-made-this.mp4',
     inProgress: false,
+    customPages: true,
+    leadImages: [
+      { type: 'video-spread', src: '/work/screen-demo/eggboy-mall.mp4' },
+      { type: 'spread-filler' },
+    ],
     tag: 'WEB DESIGN',
     title: 'eggboy.im',
     date: '2025.Nov',
