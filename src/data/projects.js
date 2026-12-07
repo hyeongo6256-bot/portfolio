@@ -256,7 +256,7 @@ export const projects = [
     year: 2025,
     thumbClass: 'work-card__thumb--3',
     thumbImage: '/work/gredo-bakery/thumb.jpg',
-    inProgress: true,
+    inProgress: false,
     customPages: true,
     leadImages: [
       '/work/gredo-bakery/detail-01.jpg',
