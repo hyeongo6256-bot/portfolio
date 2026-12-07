@@ -14,7 +14,7 @@ export default function Contact() {
         <a ref={emailRef} href="mailto:hyeongo6256@gmail.com" className="contact__email reveal">hyeongo6256@gmail.com</a>
         <div ref={linksRef} className="contact__links reveal">
           <a href="#" target="_blank" rel="noopener">Instagram</a>
-          <a href="#" target="_blank" rel="noopener">Behance</a>
+          <a href="https://www.behance.net/hyeongo625274d" target="_blank" rel="noopener">Behance</a>
           <a href="#" target="_blank" rel="noopener">LinkedIn</a>
         </div>
       </div>
