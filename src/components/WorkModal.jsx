@@ -238,7 +238,7 @@ export default function WorkModal({ project, onClose }) {
         >
           ›
         </button>
-        <div className="work-book__spread">
+        <div className={`work-book__spread${isVideoSpread ? ' work-book__spread--video-spread' : ''}`}>
           <Page key={leftIndex} page={leftPage} pageNumber={String(leftIndex + 1).padStart(2, '0')} />
           <Page key={rightIndex} page={pages[rightIndex]} pageNumber={String(rightIndex + 1).padStart(2, '0')} />
           {isVideoSpread && (
