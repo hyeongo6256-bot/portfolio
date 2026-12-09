@@ -64,6 +64,16 @@ export default function OysterEmbeddedHero({
   const colors = COLORS[mode];
   return (
     <section id="home" className="relative min-h-screen w-full bg-white overflow-hidden flex flex-col items-center justify-center py-20">
+      {/* Background video, looping like a GIF */}
+      <video
+        src="/hero/turntable-collection.mp4"
+        className="absolute inset-0 w-full h-full object-contain"
+        autoPlay
+        muted
+        loop
+        playsInline
+      />
+
       {/* Left arrow decoration */}
       <motion.div
         className="absolute left-[6%] top-[55%]"
